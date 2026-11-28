@@ -1,0 +1,5 @@
+Alpha v1.0:
+•  Added the full plugin source as a Maven project: ArenaBattleRoyalePlugin (void hub, queued Singles matches, Mannequin NPCs, world border shrinking from 1000x1000 to 16x16, match statistics), KitType with the 12 kits (Sword, Tank, Mace, Bow, Crossbow, Trident, Axe, Pots, Spear, Wolf, Trapper's, and Knockback), KitAbilityManager (kit abilities such as Pots brewing, Spear's horse, and the Wolf pack), and HubVoidGenerator for the void hub world.
+•  Added plugin.yml defining /battleroyale (alias /br) and /hub, with npc, rank, bypass, day, night, and stop subcommands, and the battleroyale.rank.owner, .creator, .vip, and .vipplus permissions.
+•  Bundled the NPC skins resource pack (npc-skins-pack.zip) in the plugin resources.
+•  Rebuilt battleroyale-3.1.0.jar from the new source layout, and updated the compiled plugin.yml copy to api-version 26.3.
