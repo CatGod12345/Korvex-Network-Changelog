@@ -1,0 +1,3 @@
+Alpha v2.1 Hotfix 2:
+•  Pregeneration tuning: arena worlds now pregenerate in a fixed mode/index order, and chunk submissions per tick were cut from 24 to 3 to reduce server load.
+•  Rebuilt the plugin jar (battleroyale-ar-v2.1-hotfix-2.jar) and committed fresh target/ build output.
