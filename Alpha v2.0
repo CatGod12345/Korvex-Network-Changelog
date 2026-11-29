@@ -1,0 +1,6 @@
+Alpha v2.0:
+•  Added Duos and Squads team modes alongside Singles: matches assign players to teams, announce each team's roster, and friendly fire between teammates is disabled.
+•  Arenas became per-mode worlds with per-mode minimum player counts (Singles 2, Duos 4, Squads 8, up to 20 players).
+•  Added arena selection: from the kit menu, players can pick a specific arena or Auto for each mode (Auto favors the fullest ready queue); the choice is remembered per player.
+•  Arena worlds are now deleted and recreated after a match (instead of only being reset) before being pregenerated for the next use.
+•  Updated the built plugin jar to battleroyale-ar-v2.0.jar and removed the old battleroyale-3.1.0.jar from the root.
