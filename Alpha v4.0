@@ -1,0 +1,6 @@
+Alpha v4.0:
+•  Reworked Pots kit brewing: right-clicking the Brewing Cauldron now opens a brewing-stand GUI where the cauldron's water level determines how many water bottles are prefilled; adding an ingredient (Wheat Seeds for Poison, Wooden Sword for Instant Damage, Dirt for Slowness, Stick for Weakness, Cobblestone for Mining Fatigue, Oak Planks for Blindness) brews one splash potion per bottle, each recipe has its own two-minute cooldown per player, and a knowledge-book button shows the recipes.
+•  Added /br end [player] to end your own match, or another player's match, with no winner.
+•  Added /br kit <kit> to change your kit while alive in an active match (replaces your inventory and armor).
+•  Strengthened the safe drop-location checks: water, lava, bubble columns, and waterlogged blocks are now treated as unsafe at the ground, feet, and head positions.
+•  Updated plugin.yml for the new commands and refreshed the compiled classes in target/.
