@@ -1,0 +1,2 @@
+Alpha v2.2 Hotfix 2:
+•  Replaced the root plugin jar with battleroyale-ar-v2.2-hotfix-2.jar and removed the v2.2 and Hotfix 1 jars; the Hotfix 2 jar is byte-identical to the Hotfix 1 build, and no source code changed in this commit.
