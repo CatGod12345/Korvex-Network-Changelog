@@ -1,0 +1,5 @@
+Alpha v2.2 Hotfix 1:
+•  Reworked arena loading into a sequential load queue (arenaLoadQueue/startNextArenaLoad), so arena worlds load and pregenerate one at a time in order instead of all at once.
+•  Added /br debug status, showing the arena loader state, how many arenas are waiting and ready overall and per mode, and the active match count.
+•  Added /br debug pregen to resume pregeneration for the arena currently loading.
+•  Updated the built plugin jar to battleroyale-ar-v2.2-hotfix-1.jar.
