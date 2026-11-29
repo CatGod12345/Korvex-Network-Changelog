@@ -1,0 +1,5 @@
+Alpha v3.0:
+•  Added the Classic Singles Arena: /br arena classic <minimum players> opens the dedicated 11th Singles world (br_arena_11) as a solo free-for-all recruiting queue for 2–100 players, and a Classic NPC type (/br npc classic) opens its kit menu; while recruiting, it is the default Singles arena unless a player picks another.
+•  Players can now change their kit while queued, and leaving a queue or match (Leave Game / /hub) was reworked.
+•  Spear kit's summonable horse was buffed: randomized higher movement speed and 40 health (20 hearts).
+•  Rewrote README.md with full documentation of the plugin (getting started, joining matches, Classic Arena, kits and abilities, hub NPCs, operator commands, and configuration).
