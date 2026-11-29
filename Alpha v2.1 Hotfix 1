@@ -1,0 +1,3 @@
+Alpha v2.1 Hotfix 1:
+•  Pregeneration performance tuning: chunk submissions per tick raised from 16 to 24, the arena scan order swapped to index-first, the scan limit set to the arena count, and the per-arena in-flight cap moved to a named constant.
+•  Updated the built plugin jar to battleroyale-ar-v2.1-hotfix-1.jar.
