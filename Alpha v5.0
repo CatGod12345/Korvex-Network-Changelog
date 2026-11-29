@@ -1,0 +1,5 @@
+Alpha v5.0.:
+•  Added VIP/VIP+ perks: players with the VIP or VIP+ role receive an unbreakable Elytra and an unlimited Wind Charge in the hub; the tagged items are removed outside the hub.
+•  Added VIP profile customization at the Player Stats NPC: set persistent custom names for weapons (typed in chat) and choose armor trim patterns and materials; the choices are saved per player and applied to later match kits.
+•  Added the skin catalog behind the Armor and Weapons crate menus and the Player Stats skin shops: paginated, color-accented previews of the non-event skins (event-exclusive skins are defined in the catalog but hidden); previews are placeholders until custom textures are ready.
+•  Updated the built plugin jar to battleroyale-ar-v5.0.jar and refreshed the compiled classes in target/ (including the new skin catalog classes).
