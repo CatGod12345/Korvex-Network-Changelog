@@ -1,0 +1,7 @@
+Alpha v6.0:
+•  Added special events during live matches: timed rolls trigger mob ambushes (3–10 hostile mobs near each living player, wearing helmets and randomly rolled armor), a five-minute lightning storm (Trident-kit players also get a temporary Riptide III trident), five-minute blindness fog, 90-second Strength II, and a super-rare ten-minute low-gravity event; event mobs, weather, effects, and tridents are cleaned up when the match ends.
+•  Skin shops became functional: skins cost one Battle Royale Skin Key (a physical item) to buy, unlock, and equip for future kits, and clicking an owned skin switches or unequips it; operators grant keys with /br key give <player>.
+•  Role badges now render as filled gradient glyph capsules from the resource pack when every online player has accepted it, with colored-text badges as the fallback.
+•  VIP weapon naming changed to one shared name per weapon class (one name for all sword tiers, one for all axe tiers, and so on), and armor trims are picked with the matching smithing-template items.
+•  Updated korvex-textures.zip (the KORVEX logo moved to the correct font texture path; the pack now also carries role badge glyphs and placeholder item models for skin previews).
+•  Updated the built plugin jar to battleroyale-ar-v6.0.jar.
