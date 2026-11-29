@@ -1,0 +1,5 @@
+Alpha v7.0:
+•  Added the Battle Pass: 150 levels with free and Pro reward tracks, XP earned during matches, and per-level rewards including Coins, Seasonal Coins, skins, new ranks, Game/Map Superboosts, Map Votes, and XP bonuses.
+•  Added Battle Pass Coins and Seasonal Coins balances, with reward claiming that checks level unlocks, Pro-track ownership, and already-claimed rewards.
+•  Matches now track per-round XP and coin earnings, last-damager kill credit, and team elimination order for reward purposes.
+•  Updated the built plugin jar to battleroyale-ar-v7.0.jar.
