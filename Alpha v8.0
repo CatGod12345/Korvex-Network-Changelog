@@ -1,0 +1,8 @@
+Alpha v8.0:
+•  Added the Coins economy: players earn 5 Coins per kill, and Coins and Seasonal Coins are paid out by Battle Pass rewards; balances are stored per player.
+•  Added the bi-weekly shop (offers rotate every 14 days; skins cost 100 Coins) and the Seasonal Shop (rotates with the 90-day Battle Pass season; skins cost 20 Seasonal Coins).
+•  Added in-world hub shops: operators place per-player offers with /br shop summon/remove (each viewer sees the model and price, or "Bought" if they own it) and place persistent countdown timers with /br shoptext create/delete; when a timer expires, that shop's offers are removed, including across restarts.
+•  Added operator economy commands: /br coins <add|remove> <player> <amount> <true|false>, /br texture <add|remove> <player> <model name> (grant or revoke skins and win effects, including for offline players registered in the plugin data), and /br reset scoins (wipes every player's Seasonal Coins).
+•  Win effects (Fireworks, Hearts, and Flame) can now be bought from in-world shop offers.
+•  Hub hardening: PvP is disabled in the hub, and armor stands, item frames, and other displays are protected from non-creative players.
+•  Updated the built plugin jar to battleroyale-ar-v8.0.jar.
