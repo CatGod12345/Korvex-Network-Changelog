@@ -1,0 +1,3 @@
+Alpha v3.2 Hotfix 1:
+•  Merged pull request #25 (the Alpha v3.2 branch, from issue23) into main.
+•  The merged tree matches the Alpha v3.2 commit, except maps/maps-list.txt and maps/map-credits.txt from Alpha 3.1 Hotfix 1 are kept (the branch commit had removed them).
